@@ -25,3 +25,7 @@ Guidelines for agents
 4. Record precedence decisions in commit messages or PR descriptions (see 99-precedence).
 
 If a local instruction conflicts with a user command, follow the precedence rules documented in instructions/99-precedence.instructions.md.
+
+Repository mutation policy
+- All repository changes must be made via pull requests. Direct pushes to the default branch (main/master) are prohibited except in emergency maintenance by the repository owner.
+- Automated skills and scripts must prepare changes in branches and either (a) create draft PRs or (b) provide a detailed PR body for the user to review and submit. Never perform unattended pushes or merges.
