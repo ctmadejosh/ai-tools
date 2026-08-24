@@ -1,0 +1,17 @@
+{
+  "name": "ai-tools",
+  "version": "0.1.0",
+  "description": "Personal AI tools repo scaffold and skills (Node.js examples)",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "jest",
+    "lint": "echo \"No linter configured\"",
+    "quality": "npm run lint && npm test"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  },
+  "jest": {
+    "testEnvironment": "node"
+  }
+}

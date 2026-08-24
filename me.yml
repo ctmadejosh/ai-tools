@@ -1,0 +1,13 @@
+name: Your Name
+email: you@example.com
+github_login: your-github-handle
+default_branch: master
+projects_dir: C:/Users/you/Projects
+default_tracker: github_issues
+primary_apps:
+  - APP-PERSONAL-1
+model_policy:
+  default: opus-5
+  fast_edit_model: codex-like
+
+# Replace placeholders above with your real values.
