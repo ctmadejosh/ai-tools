@@ -1,11 +1,18 @@
 # 99-precedence
 
-Purpose:
-- Resolve conflicts between user instruction, repo rules, and model defaults
+Purpose
+- Provide a deterministic rule for resolving conflicts between the user's instructions, repository policies, and model defaults when automation runs.
 
-Include precedence order:
-1. User explicit instruction
-2. Security and governance constraints
-3. Repo-level instructions
-4. Global instructions
-5. Model defaults
+Precedence order (highest to lowest)
+1. User explicit instruction — the direct command or approval the user gives in an interaction.
+2. Security and governance constraints — anything that blocks execution for safety or compliance (secrets, access control).
+3. Repo-level instructions (instructions/ numbered files) — local conventions and rules.
+4. Personal defaults (me.yml) — individual preferences like default_branch.
+5. Model defaults — the AI model's internal defaults or global defaults.
+
+Examples
+- If a user says "create and push the branch", that overrides a repo rule that says "stop before push" only if the user also approves credentials and security checks.
+- If a model suggests changing a secret file, security constraints prevent the change regardless of model confidence.
+
+Auditability
+- Skills must log the precedence decision in any automated change record (commit message, PR description) to make it clear why a non-default action was taken.

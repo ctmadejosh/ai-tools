@@ -1,23 +1,35 @@
 # ai-tools
 
-Personal AI tools repository scaffolded from a context pack.
+Personal AI tools repository scaffolded from a context pack. This repository contains opinionated local tooling (skills) and a set of deterministic instruction files designed to be consulted by agents or humans before automated edits.
 
 Purpose
 - Store repo-local instructions, skills, and bootstrapping artifacts for personal AI-assisted workflows.
 
 Quick start
-1. Edit me.yml with your personal values.
-2. Review files in instructions/ and customize them.
-3. Implement or extend skills in skills/.
+1. Edit `me.yml` with your personal values (name, email, github login, default branch).
+2. Read the files in `instructions/` (read-before-write guardrails).
+3. Run `node skills/repo-context/scan.js` to generate a quick repo summary.
+4. Use the skills in `skills/` to draft changes; review before pushing or merging.
 
-Structure
-- .github/: GitHub-related templates and actions
-- instructions/: numbered instruction files (read-before-write guardrails)
-- skills/: SKILL.md templates and skill implementations
-- context/: repo-context and personal defaults
+Installed tools (examples)
+- Node.js scripts under `skills/` that can scan the repo, create branches, draft PRs (via `gh`), generate docs, add tests, and prepare releases.
+
+Usage examples
+- Run a repo scan:
+  node skills/repo-context/scan.js
+
+- Create a branch and run quality gates (local):
+  node skills/ship-it/ship-it.js --branch feature/my-change
+
+- Create a draft PR (requires authenticated `gh`):
+  node skills/ship-it/ship-it.js --branch feature/my-change --create-pr
+
+Contributing
+- Customize instruction files to match your preferences.
+- Add or improve skill implementations under `skills/`.
 
 License
-- Add a LICENSE if you want to publish this repository.
+- This scaffold includes an MIT license in LICENSE. Update the copyright line in LICENSE to your preferred form.
 
 Notes
-- This is a scaffold. Replace placeholders in me.yml before use.
+- This is an actively maintained personal toolkit. Always back up important branches before experimenting with automation.

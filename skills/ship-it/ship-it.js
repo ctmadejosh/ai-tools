@@ -1,33 +1,64 @@
 #!/usr/bin/env node
 const { execSync } = require('child_process');
 const fs = require('fs');
-const path = require('path');
 
 function run(cmd) {
   return execSync(cmd, { stdio: 'inherit' });
 }
 
-function createBranch(branchName) {
-  console.log(`Creating branch ${branchName}`);
-  run(`git checkout -b ${branchName}`);
+function parseArgs() {
+  const args = process.argv.slice(2);
+  const out = { branch: null, createPr: false };
+  for (let i = 0; i < args.length; i++) {
+    const a = args[i];
+    if (a === '--branch' && args[i+1]) { out.branch = args[i+1]; i++; }
+    else if (a === '--create-pr') out.createPr = true;
+    else if (a === '--help') { console.log('Usage: ship-it --branch <name> [--create-pr]'); process.exit(0); }
+  }
+  return out;
 }
 
-function runQualityGates() {
-  console.log('Running quality gates: npm run quality');
+function createBranch(name) {
+  console.log(`Creating branch ${name}`);
+  run(`git checkout -b ${name}`);
+}
+
+function runQuality() {
+  console.log('Running quality gates (npm ci, lint if present, npm test)');
+  if (fs.existsSync('package.json')) {
+    try { run('npm ci'); } catch (e) { console.error('npm ci failed'); process.exit(1); }
+    const pkg = JSON.parse(fs.readFileSync('package.json','utf8'));
+    if (pkg.scripts && pkg.scripts.lint) {
+      try { run('npm run lint'); } catch (e) { console.error('lint failed'); process.exit(1); }
+    }
+    if (pkg.scripts && pkg.scripts.test) {
+      try { run('npm test'); } catch (e) { console.error('tests failed'); process.exit(1); }
+    }
+  } else {
+    console.log('No package.json — skipping npm-based gates');
+  }
+}
+
+function createPr(branch) {
   try {
-    run('npm run quality');
+    const title = `Draft: ${branch}`;
+    run(`gh pr create --title "${title}" --body "Draft PR created by ship-it" --head "${branch}" --base main --draft`);
+    console.log('Draft PR created (see gh output)');
   } catch (e) {
-    console.error('Quality gates failed — review output');
-    process.exit(1);
+    console.error('gh pr create failed. Ensure gh is authenticated and you have repo permissions.');
   }
 }
 
 if (require.main === module) {
-  const branch = process.argv[2] || 'feature/ai-skill';
+  const args = parseArgs();
+  const branch = args.branch || `feature/ai-${Date.now()}`;
   createBranch(branch);
-  runQualityGates();
-  // Stop before push/merge as per ship-it contract
-  console.log('Branch created and quality gates run. Stopping before push.');
+  runQuality();
+  console.log('Stopping before push by default.');
+  if (args.createPr) {
+    console.log('Creating draft PR using gh (requires authentication)');
+    createPr(branch);
+  }
 }
 
-module.exports = { createBranch, runQualityGates };
+module.exports = { parseArgs, createBranch, runQuality, createPr };

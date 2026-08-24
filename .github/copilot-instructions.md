@@ -1,6 +1,8 @@
 # Copilot / Local AI Instructions Index
 
-This file points to the numbered instruction files in the instructions/ folder. Follow the numbered order before making edits.
+This file is the authoritative read-before-write index for repository-local automation and Copilot-style agents.
+
+Read these files in numeric order before making edits. Local skills and automated agents must consult these files first.
 
 Instruction files (read in numeric order):
 - instructions/00-identity.instructions.md
@@ -12,5 +14,14 @@ Instruction files (read in numeric order):
 - instructions/60-engineering-quality.instructions.md
 - instructions/99-precedence.instructions.md
 
-Guideline
-Always read repo-local instructions before making code changes or issuing automated edits.
+Model policy
+- Default model for planning and synthesis: Opus 5.
+- For bulk mechanical edits a faster model may be used, but final validation must be performed using Opus 5.
+
+Guidelines for agents
+1. Always run `repo-context` to gather constraints and tool availability before making cross-cutting changes.
+2. Never push or merge without explicit user approval (see 20-git-workflow).
+3. Never log secrets; reference env var names only (see 50-secrets).
+4. Record precedence decisions in commit messages or PR descriptions (see 99-precedence).
+
+If a local instruction conflicts with a user command, follow the precedence rules documented in instructions/99-precedence.instructions.md.
