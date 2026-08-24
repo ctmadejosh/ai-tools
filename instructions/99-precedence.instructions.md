@@ -16,3 +16,7 @@ Examples
 
 Auditability
 - Skills must log the precedence decision in any automated change record (commit message, PR description) to make it clear why a non-default action was taken.
+
+Repository mutation override
+- The precedence rules do not waive the repository's strict mutation rule: all changes must be performed via pull requests unless an emergency override is explicitly granted by the repo owner.
+- Any emergency direct commit must be followed by a post-facto PR describing the change, why the emergency was necessary, and steps taken to revert or reconcile the event.

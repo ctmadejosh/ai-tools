@@ -30,3 +30,7 @@ Pull Requests
 Automation
 - Skills should draft PRs but stop before pushing or merging unless explicitly authorized by the user.
 - Release automation may rely on Conventional Commits to generate changelogs and determine semver bumps.
+
+Strict mutation rule
+- ALL changes to repository code, documentation, configuration, or workflow files must be made via a pull request. The only exceptions are emergency maintenance performed directly by the repository owner and explicitly documented in a top-level runbook.
+- Automated scripts must never push directly to main/master; they must create branches and open draft PRs for human review.
