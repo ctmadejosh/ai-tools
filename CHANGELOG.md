@@ -4,6 +4,9 @@ What changed in this repo, newest first. The [changelog skill](skills/changelog/
 
 ## 2026-12-31
 
+- **Improved:** The changelog skill now asks for how a change works and what was traded off, under the plain-English note. (#6)
+  - **How it works:** Two extra parts per entry. On juasoh.com they're folded away until someone opens them.
+  - **Trade-off:** Entries take longer to write, and a reason nobody recorded is left out instead of guessed, so some older entries won't have one.
 - **New:** A skill that keeps my npm package, `npx juasoh`, up to date whenever my projects or links change. (#5)
 - **New:** A changelog skill. Whenever one of my repos changes, it gets a plain-English entry like these. (#4)
 - **New:** Seven guides for building and showing a site: case studies, pictures, documentation, plain wording, short videos, diagrams and visitor counts. (#3)
