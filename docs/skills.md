@@ -39,6 +39,7 @@ These are written guides with no script. They describe how juasoh.com and its su
 | [architecture-diagram](../skills/architecture-diagram/SKILL.md) | Add an interactive diagram to a case study |
 | [subdomain-analytics](../skills/subdomain-analytics/SKILL.md) | Count visitors on a new subdomain without exposing private ones |
 | [changelog](../skills/changelog/SKILL.md) | Add a plain-English entry every time a repo or site changes |
+| [update-npm-package](../skills/update-npm-package/SKILL.md) | Keep `npx juasoh` up to date with the projects and links on juasoh.com |
 
 To use them in Claude Code, copy the folders you want into `~/.claude/skills/`.
 

@@ -11,6 +11,7 @@ const guides = [
   'architecture-diagram',
   'subdomain-analytics',
   'changelog',
+  'update-npm-package',
 ];
 const read = (name) => fs.readFileSync(path.join(root, 'skills', name, 'SKILL.md'), 'utf8');
 
