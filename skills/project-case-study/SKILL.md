@@ -42,7 +42,7 @@ Leave out private addresses, account names, tokens, resource IDs and other peopl
 ## 5. Add the entry
 
 - Card: `title`, `context`, `description`, `stack`, `status` (`Live` or `Beta`, or leave it out if finished), `links`, and `caseStudy` if it has one.
-- Case study: fill in the `CaseStudy` type. Plain English first in `lede`, `tldr` and `facts`; technical detail goes in the sections (see `plain-english-first`).
+- Case study: fill in the `CaseStudy` type. Plain English first in `lede`, `tldr` and `facts`; technical detail goes in the sections (see `plain-english-first`). If the project connects to other services, one section explains how.
 
 **Links are required:**
 1. The live site, if it's public.

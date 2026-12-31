@@ -13,7 +13,7 @@ Works in the website repo. Diagrams are data in `src/data/architecture.ts`, keye
 2. **List the parts** (`nodes`). Each has two names: `plain` ("Front door") and `technical` ("API Gateway"). Keep labels to about 18 characters and details to about 22, because they don't wrap.
 3. **Connect them** (`edges`). An arrow points the way the request or data goes.
 4. **Group them** (`zones`) by where they run, such as Cloudflare or AWS.
-5. **Write the journeys**: things that happen, such as "You send me a message". Each lists the parts it touches in order, with a plain and a technical sentence. Every part must be in at least one journey.
+5. **Write the journeys**: things that happen, such as "You send me a message". Each lists the parts it touches in order, with a plain and a technical sentence. Every part must be in at least one journey. If the system signs in to other services, one journey shows how an account gets connected.
 6. **Place everything twice**, for `wide` and `narrow` screens. Arrows shouldn't cross a box or a label.
 7. **Write `alt`**: the whole drawing as text, for screen readers.
 8. Link to the full write-up on GitHub, and update that write-up to match.

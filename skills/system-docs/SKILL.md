@@ -23,8 +23,9 @@ Skip a section only if the system has nothing for it. If the answer is "none", s
 6. **Caching and queues**: what's cached, for how long, and what happens when a job fails or runs twice.
 7. **Data sources and scripts**: where data comes from, what each script does, when it runs.
 8. **Security**: who can do what, and where secrets are kept (names only, never values).
-9. **Trade-offs**: what was chosen, instead of what, and the cost.
-10. **How to build it again**, from an empty folder, with commands that work.
+9. **Connections to other services**: how each account gets connected, what permissions it asks for, where the token is kept, and what happens when it expires.
+10. **Trade-offs**: what was chosen, instead of what, and the cost.
+11. **How to build it again**, from an empty folder, with commands that work.
 
 ## Style
 
