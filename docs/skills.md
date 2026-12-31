@@ -38,7 +38,7 @@ These are written guides with no script. They describe how juasoh.com and its su
 | [explainer-video](../skills/explainer-video/SKILL.md) | Make a 30-second narrated video |
 | [architecture-diagram](../skills/architecture-diagram/SKILL.md) | Add an interactive diagram to a case study |
 | [subdomain-analytics](../skills/subdomain-analytics/SKILL.md) | Count visitors on a new subdomain without exposing private ones |
-| [changelog](../skills/changelog/SKILL.md) | Add a plain-English entry every time a repo or site changes |
+| [changelog](../skills/changelog/SKILL.md) | Add an entry every time a repo or site changes: plain English first, then how it works and the trade-offs |
 
 To use them in Claude Code, copy the folders you want into `~/.claude/skills/`.
 
