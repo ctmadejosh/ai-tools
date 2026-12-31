@@ -25,6 +25,22 @@ release-agent (skills/release-agent)
 - gh-release.js: Same as release but with an option --publish to tag, push, and create a GitHub release using gh. Use with care.
 - Usage: node skills/release-agent/gh-release.js [--publish] [--notes "Release notes"]
 
+Skills for building and showing sites
+
+These are written guides with no script. They describe how juasoh.com and its subdomains are built.
+
+| Skill | Use it to |
+|---|---|
+| [project-case-study](../skills/project-case-study/SKILL.md) | Give every public subdomain a project card or case study, backed by GitHub links and documentation |
+| [project-thumbnail](../skills/project-thumbnail/SKILL.md) | Give every subdomain and project a relevant picture, on its card and when its link is shared |
+| [system-docs](../skills/system-docs/SKILL.md) | Write docs that explain a system end to end |
+| [plain-english-first](../skills/plain-english-first/SKILL.md) | Write text anyone understands, with technical detail one step away |
+| [explainer-video](../skills/explainer-video/SKILL.md) | Make a 30-second narrated video |
+| [architecture-diagram](../skills/architecture-diagram/SKILL.md) | Add an interactive diagram to a case study |
+| [subdomain-analytics](../skills/subdomain-analytics/SKILL.md) | Count visitors on a new subdomain without exposing private ones |
+
+To use them in Claude Code, copy the folders you want into `~/.claude/skills/`.
+
 Notes
 - Many of these tools assume Node.js and the gh CLI are available for advanced actions (creating PRs or releases).
 - Automation is conservative: by default scripts avoid making remote changes unless the user explicitly requests publishing or PR creation.
