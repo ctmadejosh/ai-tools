@@ -25,7 +25,7 @@ release-agent (skills/release-agent)
 - gh-release.js: Same as release but with an option --publish to tag, push, and create a GitHub release using gh. Use with care.
 - Usage: node skills/release-agent/gh-release.js [--publish] [--notes "Release notes"]
 
-Skills for building and showing sites
+Skills for building, showing and securing sites
 
 These are written guides with no script. They describe how juasoh.com and its subdomains are built.
 
@@ -40,6 +40,8 @@ These are written guides with no script. They describe how juasoh.com and its su
 | [subdomain-analytics](../skills/subdomain-analytics/SKILL.md) | Count visitors on a new subdomain without exposing private ones |
 | [changelog](../skills/changelog/SKILL.md) | Add an entry every time a repo or site changes: plain English first, then how it works and the trade-offs |
 | [update-npm-package](../skills/update-npm-package/SKILL.md) | Keep `npx juasoh` up to date with the projects and links on juasoh.com |
+| [security-audit](../skills/security-audit/SKILL.md) | Check a site or repo for security problems, fix them on a branch and report |
+| [secure-deploys](../skills/secure-deploys/SKILL.md) | Deploy to AWS from GitHub without stored keys or broad access |
 
 To use them in Claude Code, copy the folders you want into `~/.claude/skills/`.
 

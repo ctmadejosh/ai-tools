@@ -4,6 +4,9 @@ What changed in this repo, newest first. The [changelog skill](skills/changelog/
 
 ## 2026-12-31
 
+- **New:** Two skills: one for auditing a project's security, and one for deploying to AWS safely. (#PRNUM)
+  - **How it works:** Written guides an assistant follows. Nothing changes live without my approval.
+  - **Trade-off:** Stricter deploys mean the list of server changes appears after merging, not on the pull request.
 - **Improved:** The changelog skill now asks for how a change works and what was traded off, under the plain-English note. (#6)
   - **How it works:** Two extra parts per entry. On juasoh.com they're folded away until someone opens them.
   - **Trade-off:** Entries take longer to write, and a reason nobody recorded is left out instead of guessed, so some older entries won't have one.

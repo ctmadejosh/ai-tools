@@ -12,6 +12,8 @@ const guides = [
   'subdomain-analytics',
   'changelog',
   'update-npm-package',
+  'security-audit',
+  'secure-deploys',
 ];
 const read = (name) => fs.readFileSync(path.join(root, 'skills', name, 'SKILL.md'), 'utf8');
 
