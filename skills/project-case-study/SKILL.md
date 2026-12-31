@@ -14,7 +14,7 @@ Works in the website repo, `ctmadejosh/joshua-asoh-portfolio-website`.
 A subdomain is **private until Josh says otherwise**. If he hasn't said, ask him once, then follow the answer.
 
 If it's private:
-- Don't add a card, a case study, documentation, a sitemap entry or a link.
+- Don't add a card, a card thumbnail, a case study, documentation, a sitemap entry or a link.
 - Don't name or describe it in code, tests, commits, branch names or pull requests. The website repo and this one are public. "A private site for someone" is still a mention.
 - Tell Josh in the conversation that you left it out, not in the pull request.
 
@@ -54,11 +54,12 @@ Never make a repo public to get a link. Check its files and history for private 
 
 ## 6. Add the visuals
 
-- Social preview image: `npm run og`, and commit only the new image.
+- **Thumbnail, required:** use the `project-thumbnail` skill for the card, and for the subdomain's own link preview.
+- The case study's link preview: `npm run og`, and commit only the new image.
 - Video: use the `explainer-video` skill.
 - Diagram, if several parts talk to each other: use the `architecture-diagram` skill.
 
-If you skip one, tell Josh which.
+The video and diagram can come later. If you skip one, tell Josh which.
 
 ## 7. Check and open a pull request
 
@@ -66,6 +67,6 @@ If you skip one, tell Josh which.
 npm run lint && npm run typecheck && npm run build && npm run test:e2e
 ```
 
-`e2e/evidence.spec.ts` fails if a project has no GitHub link or a linked page is missing. Look at the new page at phone and desktop width. Search the diff for private names before you push, including the commit message.
+`e2e/evidence.spec.ts` fails if a project has no GitHub link or thumbnail, or a linked page is missing. Look at the new page at phone and desktop width. Search the diff for private names before you push, including the commit message.
 
 Open the pull request with the preview link. **Merge only when Josh says to.**

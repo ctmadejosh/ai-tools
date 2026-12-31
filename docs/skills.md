@@ -32,6 +32,7 @@ These are written guides with no script. They describe how juasoh.com and its su
 | Skill | Use it to |
 |---|---|
 | [project-case-study](../skills/project-case-study/SKILL.md) | Give every public subdomain a project card or case study, backed by GitHub links and documentation |
+| [project-thumbnail](../skills/project-thumbnail/SKILL.md) | Give every subdomain and project a relevant picture, on its card and when its link is shared |
 | [system-docs](../skills/system-docs/SKILL.md) | Write docs that explain a system end to end |
 | [plain-english-first](../skills/plain-english-first/SKILL.md) | Write text anyone understands, with technical detail one step away |
 | [explainer-video](../skills/explainer-video/SKILL.md) | Make a 30-second narrated video |

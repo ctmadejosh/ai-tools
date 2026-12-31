@@ -4,6 +4,7 @@ const path = require('path');
 const root = path.join(__dirname, '..');
 const guides = [
   'project-case-study',
+  'project-thumbnail',
   'system-docs',
   'plain-english-first',
   'explainer-video',
