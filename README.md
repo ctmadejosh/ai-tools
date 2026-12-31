@@ -14,7 +14,7 @@ Quick start
 Installed tools (examples)
 - Node.js scripts under `skills/` that can scan the repo, create branches, draft PRs (via `gh`), generate docs, add tests, and prepare releases.
 
-- Written guides for building and showing sites: case studies, thumbnails, docs, plain-English wording, explainer videos, architecture diagrams, analytics, changelogs and keeping `npx juasoh` current. See [docs/skills.md](docs/skills.md).
+- Written guides for building and showing sites: case studies, thumbnails, docs, plain-English wording, explainer videos, architecture diagrams, analytics, changelogs, keeping `npx juasoh` current, security audits and safe deploys. See [docs/skills.md](docs/skills.md).
 
 Usage examples
 - Run a repo scan:
