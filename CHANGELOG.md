@@ -4,7 +4,7 @@ What changed in this repo, newest first. The [changelog skill](skills/changelog/
 
 ## 2026-12-31
 
-- **New:** Two skills: one for auditing a project's security, and one for deploying to AWS safely. (#PRNUM)
+- **New:** Two skills: one for auditing a project's security, and one for deploying to AWS safely. (#7)
   - **How it works:** Written guides an assistant follows. Nothing changes live without my approval.
   - **Trade-off:** Stricter deploys mean the list of server changes appears after merging, not on the pull request.
 - **Improved:** The changelog skill now asks for how a change works and what was traded off, under the plain-English note. (#6)
