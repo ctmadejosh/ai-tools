@@ -10,6 +10,7 @@ const guides = [
   'explainer-video',
   'architecture-diagram',
   'subdomain-analytics',
+  'changelog',
 ];
 const read = (name) => fs.readFileSync(path.join(root, 'skills', name, 'SKILL.md'), 'utf8');
 
