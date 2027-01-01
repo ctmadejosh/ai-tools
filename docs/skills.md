@@ -42,6 +42,7 @@ These are written guides with no script. They describe how juasoh.com and its su
 | [update-npm-package](../skills/update-npm-package/SKILL.md) | Keep `npx juasoh` up to date with the projects and links on juasoh.com |
 | [security-audit](../skills/security-audit/SKILL.md) | Check a site or repo for security problems, fix them on a branch and report |
 | [secure-deploys](../skills/secure-deploys/SKILL.md) | Deploy to AWS from GitHub without stored keys or broad access |
+| [research-and-compare](../skills/research-and-compare/SKILL.md) | Research any new topic, compare the work with what peers do (better, worse or the same), and prove it's solved with measurable checks |
 
 To use them in Claude Code, copy the folders you want into `~/.claude/skills/`.
 

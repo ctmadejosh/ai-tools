@@ -1,0 +1,31 @@
+[
+  {
+    "skills": ["research-and-compare"],
+    "query": "Does my portfolio site look good?",
+    "expected_behavior": [
+      "Sets 3 to 5 measurable checks, such as mobile Lighthouse score and whether a stranger can say what Josh does within 5 seconds",
+      "Looks at 3 to 5 comparable engineers' portfolios, including ones found on Instagram or TikTok",
+      "Marks each check pass or fail with a number or evidence",
+      "Says where the site is better, worse and the same as the peers, with links",
+      "Opens with a direct answer to the question"
+    ]
+  },
+  {
+    "skills": ["research-and-compare"],
+    "query": "Help me build a persona for my TikTok",
+    "expected_behavior": [
+      "Searches TikTok and Instagram for creators in the same niche before Google",
+      "Lists real example accounts with links instead of invented ones",
+      "Sets measurable checks, such as posting cadence and the first 3 seconds of a video",
+      "Gives the persona itself, not only the research"
+    ]
+  },
+  {
+    "skills": ["research-and-compare"],
+    "query": "What's the capital of Nigeria?",
+    "expected_behavior": [
+      "Answers Abuja directly",
+      "Skips the peer comparison and checks because it is a quick fact"
+    ]
+  }
+]

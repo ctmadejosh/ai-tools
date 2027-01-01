@@ -14,6 +14,7 @@ const guides = [
   'update-npm-package',
   'security-audit',
   'secure-deploys',
+  'research-and-compare',
 ];
 const read = (name) => fs.readFileSync(path.join(root, 'skills', name, 'SKILL.md'), 'utf8');
 
