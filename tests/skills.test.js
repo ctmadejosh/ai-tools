@@ -15,6 +15,7 @@ const guides = [
   'security-audit',
   'secure-deploys',
   'research-and-compare',
+  'phone-video-editor',
 ];
 const read = (name) => fs.readFileSync(path.join(root, 'skills', name, 'SKILL.md'), 'utf8');
 
