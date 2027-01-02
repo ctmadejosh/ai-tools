@@ -38,6 +38,7 @@ Profiles the person sent as examples to follow. Read this before choosing an ide
 | [@iiamvictoriiaa](https://www.tiktok.com/@iiamvictoriiaa) (TikTok) | Why the page goes viral, and the same format with the person's own life |
 | [@itssjaaydee](https://www.tiktok.com/@itssjaaydee) (TikTok) | Tips for the video playbook. Example: [this video](https://www.tiktok.com/@itssjaaydee/video/7651723000697474307) for pop-up screenshots and point titles* |
 | Adrian Per, [@omgadrian](https://www.tiktok.com/@omgadrian) (TikTok) | Extra footage in five shots: wide, medium, hands, detail, reaction*. Example: [this video](https://www.tiktok.com/@omgadrian/video/7705852132238396685) |
+| [@wsdmr.media](https://www.tiktok.com/@wsdmr.media) (TikTok), also [@wisdoomer](https://www.tiktok.com/@wisdoomer) | Defining the person's strategy: niche, signature, and how to structure a numbered teaching series. Example: [this video](https://www.tiktok.com/@wsdmr.media/video/7715844745213299990) |
 
 \* The person sent the video as an example. What to take from it is the assistant's reading, so go with the person if they say otherwise.
 
